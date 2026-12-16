@@ -61,18 +61,18 @@ def request_form(work=None, production=""):
     <label>La tua idea <textarea name="idea" required maxlength="650" placeholder="Soggetto, stile o quello che hai in mente"></textarea></label>
     <div class="form-row"><label>Zona <span>(facoltativa)</span><input name="zone" maxlength="80" placeholder="Es. avambraccio"></label>
     <label>Dimensione <span>(facoltativa)</span><input name="size" maxlength="80" placeholder="Es. circa 12 cm"></label></div>
-    <button class="button primary" type="submit" data-prepare hidden>Prepara il messaggio</button>
-    <p class="form-help">Il messaggio parte quando lo invii tu in WhatsApp.</p>
+    <button class="button primary" type="submit" data-prepare hidden>Rivedi la richiesta</button>
+    <p class="form-help">Potrai rileggere il testo e aggiungere foto in WhatsApp.</p>
     <p class="form-result" role="status" hidden></p>
-    <div class="draft-panel" hidden><label>Messaggio da inviare<textarea class="message-draft" maxlength="1900"></textarea></label>
-    <div class="actions"><a class="button primary whatsapp-link" href="https://wa.me/{studio['whatsapp']}">Apri WhatsApp</a><button type="button" class="button outline" data-copy>Copia testo</button></div></div>
+    <div class="draft-panel" hidden><p class="draft-title">La tua richiesta è pronta</p><label>Messaggio da inviare<textarea class="message-draft" maxlength="1900"></textarea></label>
+    <div class="actions"><a class="button primary whatsapp-link" href="https://wa.me/{studio['whatsapp']}">Apri WhatsApp</a><button type="button" class="button outline" data-copy>Copia testo</button><button type="button" class="text-link draft-edit" data-edit>Modifica i dettagli</button></div></div>
     <noscript><p>Per inviare la richiesta, usa il modulo ufficiale dello studio.</p></noscript></form>'''
 
 def card(work):
     slug = work['slug']
     return (f'<article class="work" data-category="{work["category"]}" data-work="{slug}">'
             f'<a href="@@project:{slug}@@"><figure>{image(slug, work["alt"], "portrait", True)}</figure>'
-            f'<div class="work-meta"><h3>{escape(work["title"])}</h3><span>{escape(categories[work["category"]])}</span></div></a></article>')
+            f'<div class="work-meta"><div><span>{escape(categories[work["category"]])}</span><h3>{escape(work["title"])}</h3></div><b class="work-open" aria-hidden="true">+</b></div></a></article>')
 
 def home_markup():
     faq = ''.join(f'<details><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>' for question, answer in data['faq'])
@@ -134,7 +134,7 @@ def page(body, page_title=title, desc=description, path='/', cover='maschera-sul
 </div></header>
 <main id="contenuto" tabindex="-1">{body}</main>
 <footer class="shell footer"><span>The Max Tattoo di Max Rambelli · P. IVA {studio['vat']}</span><nav aria-label="Link dello studio"><a href="{studio['instagram']}">Instagram</a><a href="{studio['facebook']}">Facebook</a><a href="{studio['booking']}">Modulo ufficiale</a></nav></footer>
-<aside class="mobile-cta" hidden aria-label="Richiesta rapida"><a class="button primary" href="#richiesta" data-request-target>Richiedi un appuntamento</a></aside>
+<aside class="mobile-cta" hidden aria-label="Azioni rapide"><a class="button outline" href="{home}#portfolio">Lavori</a><a class="button primary" href="#richiesta" data-request-target>Richiedi un appuntamento</a></aside>
 <dialog class="photo-dialog" aria-label="Foto del tatuaggio"><div class="photo-tools"><div><button type="button" data-step="-1">Precedente</button><button type="button" data-step="1">Successiva</button><button type="button" data-zoom aria-pressed="false">Ingrandisci</button></div><form method="dialog"><button autofocus>Chiudi</button></form></div><img alt=""><p class="photo-label"></p></dialog>
 {scripts}
 </body></html>'''

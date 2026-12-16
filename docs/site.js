@@ -147,6 +147,17 @@ $$('.request-form').forEach(form => {
     channel.href = 'https://wa.me/' + form.dataset.number + '?text=' + encodeURIComponent(draft.value);
   }
   draft.addEventListener('input', updateLink);
+  $('[data-edit]', form).addEventListener('click', () => {
+    panel.hidden = true;
+    result.hidden = true;
+    form.elements.idea.focus();
+  });
+  [...form.elements].filter(field => ['idea','zone','size'].includes(field.name)).forEach(field => {
+    field.addEventListener('input', () => {
+      panel.hidden = true;
+      result.hidden = true;
+    });
+  });
   form.addEventListener('submit', event => {
     event.preventDefault();
     const idea = form.elements.idea.value.trim();
@@ -164,7 +175,7 @@ $$('.request-form').forEach(form => {
       reference && 'Riferimento dal portfolio: ' + reference].filter(Boolean).join('\n');
     updateLink();
     result.hidden = false;
-    result.textContent = 'Bozza pronta. Puoi modificarla prima di aprire WhatsApp.';
+    result.textContent = 'Puoi modificare la bozza prima di aprire WhatsApp.';
     panel.hidden = false;
     draft.focus();
   });
