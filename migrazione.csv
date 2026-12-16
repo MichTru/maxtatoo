@@ -1,0 +1,16 @@
+URL attuale,Destinazione prevista,Intervento
+/,/,Sostituire homepage dopo approvazione
+/gallery/,/#portfolio,Valutare 301 dopo inventario e importazione archivio completo
+/portfolio-types/japan/,/?stile=japan#portfolio,Valutare 301 dopo importazione di tutti i lavori Japan
+/portfolio-types/traditional/,/?stile=traditional#portfolio,Valutare 301 dopo importazione di tutti i lavori Traditional
+/portfolio-types/cover-up/,/?stile=cover-up#portfolio,Valutare 301 dopo importazione di tutti i cover-up
+/portfolio-types/*,URL WordPress attuale,Mantenere categorie non migrate e verificare quelle candidate
+/portfolio-item/*,URL WordPress attuale,Mantenere e mappare i singoli URL solo dopo confronto delle fotografie
+/contatti/,/#studio,Candidato 301 dopo verifica di recapiti e orari
+/prenotazioni/,/prenotazioni/,Preservare WordPress e testare invio controllato
+/social/,/social/,Preservare finché non viene migrato
+/inspiration/,/inspiration/,Preservare
+/schizzi/,/schizzi/,Preservare
+/pittura/ e sottopagine,URL WordPress attuale,Preservare
+/privacy-policy-e-cookies/,URL WordPress attuale,Preservare e aggiornare quando definito il flusso
+/wp-content/uploads/*,URL WordPress attuale,Preservare media e documenti citati

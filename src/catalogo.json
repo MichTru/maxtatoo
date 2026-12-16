@@ -1,0 +1,34 @@
+{
+  "studio": {
+    "name": "The Max Tattoo",
+    "artist": "Max Rambelli",
+    "street": "Via Franceschino Mariotti, 31",
+    "city": "48022 Lugo (RA)",
+    "phone": "+39054533816",
+    "phoneLabel": "0545 33816",
+    "whatsapp": "393474207083",
+    "booking": "https://themaxtattoo.com/prenotazioni/",
+    "instagram": "https://www.instagram.com/themaxtattoo/",
+    "facebook": "https://www.facebook.com/pages/Tattoo-The-Max/64913726135",
+    "website": "https://themaxtattoo.com",
+    "vat": "01323840395"
+  },
+  "categories": {"japan":"Japan","traditional":"Traditional","cover-up":"Cover-up"},
+  "works": [
+    {"slug":"maschera-sul-torso","category":"traditional","title":"Maschera sul torso","placement":"Torso","alt":"Torso tatuato con una maschera al centro e motivi a colori sul petto","note":"La composizione si sviluppa dal petto fino al ventre. La maschera al centro è incorniciata da motivi che si estendono ai lati del busto."},
+    {"slug":"onde-e-carpe","category":"japan","title":"Onde e carpe","placement":"Braccio","alt":"Tre angolazioni di un tatuaggio giapponese a colori sul braccio","note":"Tre viste dello stesso braccio mostrano come le onde e le carpe si raccordano attorno alla spalla e lungo il braccio."},
+    {"slug":"cover-up-sul-braccio","category":"cover-up","title":"Cover-up sul braccio","placement":"Braccio","alt":"Tre foto del braccio, dal vecchio tatuaggio al cover-up a colori","note":"La prima foto mostra il tatuaggio di partenza. Le altre due documentano il nuovo pezzo da angolazioni diverse, con una composizione che si estende oltre la zona iniziale."},
+    {"slug":"uccello-in-volo","category":"traditional","title":"Uccello in volo","placement":"Braccio","alt":"Tatuaggio a colori di un uccello con un’ala dispiegata e un rosario","note":"L’ala aperta e il rosario allungano la composizione. Il verde e il giallo del corpo emergono tra le linee scure."},
+    {"slug":"teschio-e-cover-up","category":"cover-up","title":"Teschio e cover-up","placement":"Braccio","alt":"Foto prima e dopo del cover-up con un teschio a colori","note":"Nell’accostamento si vede il passaggio dal tatuaggio iniziale a un disegno più esteso, con un teschio e motivi a colori."},
+    {"slug":"cuore-e-rosa","category":"traditional","title":"Cuore e rosa","alt":"Tatuaggio con rosa rossa, cuore ornamentale e rosario","note":"Il rosso della rosa si stacca dal cuore ornamentale e dal rosario, disegnati con una trama di linee scure."},
+    {"slug":"cover-up-con-fiori","category":"cover-up","title":"Cover-up con fiori","alt":"Confronto fotografico di un cover-up con fiori rossi","note":"Le immagini d’archivio documentano il lavoro da più lati, dalle zone da coprire alla composizione floreale finita."},
+    {"slug":"bandiera-e-teschio","category":"traditional","title":"Bandiera e teschio","alt":"Tatuaggio di una bandiera con teschio e ossa incrociate","note":"Una bandiera piegata attorno a un teschio, con contorni marcati e ombreggiature leggere."}
+  ],
+  "faq": [
+    ["È il mio primo tatuaggio. Da dove parto?","Descrivi il soggetto o l’idea e indica la zona del corpo, se l’hai già scelta. Puoi usare come riferimento una foto o un lavoro del portfolio."],
+    ["Posso chiedere un disegno personalizzato?","Sì, il modulo dello studio prevede una richiesta per disegni personalizzati. Spiega cosa ti interessa del riferimento e quali elementi vorresti cambiare."],
+    ["Che foto serve per un cover-up?","Prepara una foto ben illuminata in cui si veda tutto il tatuaggio da coprire e, se possibile, anche la pelle intorno."],
+    ["Come chiedo un preventivo?","Indica soggetto, zona e dimensioni anche approssimative. Se hai una foto di riferimento, allegala al modulo o nella chat."],
+    ["Dove si trova lo studio?","In via Franceschino Mariotti 31, nel centro di Lugo (RA). Trovi il link alle indicazioni nella sezione Studio."]
+  ]
+}
