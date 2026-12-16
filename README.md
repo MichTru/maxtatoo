@@ -45,3 +45,9 @@ La fotografia della hero è un lavoro autentico, con ritaglio mobile. La sequenz
 - Chromium desktop e viewport da 375, 390, 768 e 1440 px, con controllo di larghezza della pagina, caricamento della hero, CTA iniziali e menu mobile.
 - Filtri, lightbox con tastiera, zoom, ritorno alla selezione, bozza con accenti e riferimento, e flusso di richiesta in HTML autonomo. La bozza è stata verificata senza inviarla.
 - Restano da verificare Safari iOS e Chrome Android su dispositivi fisici, tastiera iOS, movimento ridotto in browser, rete mobile simulata e misure CWV su un hosting reale. Il sito non raccoglie analytics.
+
+## GitHub Pages
+
+La demo per GitHub Pages è in `docs/`. Rigenerala con `python3 build_pages.py`.
+In Settings → Pages scegli **Deploy from a branch**, ramo **main**, cartella **/docs**.
+L’indirizzo previsto è [michtru.github.io/maxtatoo/](https://michtru.github.io/maxtatoo/).
