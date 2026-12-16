@@ -260,3 +260,39 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   }), {threshold:.28});
   $$('.cover-story figure').forEach(figure => observer.observe(figure));
 }
+
+if (filters.length) {
+  $$('[data-style-link]').forEach(link => link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const category = link.dataset.styleLink;
+    filterPortfolio(category, true);
+    storage.write({filter:category});
+    if (single) {
+      location.hash = 'portfolio';
+    } else {
+      history.pushState({portfolioStyle:true}, '', link.getAttribute('href'));
+    }
+    $('#portfolio-title').setAttribute('tabindex', '-1');
+    $('#portfolio-title').focus({preventScroll:true});
+    $('#portfolio').scrollIntoView();
+  }));
+  window.addEventListener('popstate', () => {
+    if (single) return;
+    const category = new URLSearchParams(location.search).get('stile');
+    filterPortfolio(filters.some(button => button.dataset.filter === category) ? category : 'tutti');
+  });
+}
+const coverControls = $('.cover-controls');
+if (coverControls) {
+  const coverStory = $('.cover-story');
+  coverControls.hidden = false;
+  $$('[data-cover]', coverControls).forEach(button => button.addEventListener('click', () => {
+    const mode = button.dataset.cover;
+    coverStory.dataset.mode = mode;
+    $$('[data-cover]', coverControls).forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    $$('figure', coverStory).forEach((figure, index) => {
+      figure.hidden = mode !== 'entrambi' && mode !== (index === 0 ? 'prima' : 'dopo');
+    });
+  }));
+}
