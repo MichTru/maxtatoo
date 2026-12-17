@@ -23,9 +23,9 @@ a{color:inherit}
 .film figure:nth-child(3) img{filter:contrast(1.15) saturate(1.05)}
 .film figcaption{font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.08em;padding-top:6px;text-align:left;color:#aaa}
 @keyframes film{to{transform:translateX(-50%)}}
-.statement{padding:110px 20px 90px;position:relative}
+.statement{padding:72px 20px 80px;position:relative}
 .statement .tag{font-family:"Space Mono",monospace;font-size:11px;text-transform:uppercase}
-.statement h2{font-family:Anton,sans-serif;text-transform:uppercase;text-align:right;font-size:clamp(44px,12.5vw,124px);line-height:.94;margin:30px 0 54px}
+.statement h2{font-family:Anton,sans-serif;text-transform:uppercase;text-align:right;font-size:clamp(44px,12.5vw,124px);line-height:.94;margin:22px 0 36px}
 .cols{display:grid;gap:36px}
 @media(min-width:760px){.cols{grid-template-columns:1fr 1fr}.statement{padding:130px 7vw 110px}}
 .cols p{font-family:"Space Mono",monospace;font-size:13px;line-height:1.75;text-transform:uppercase;max-width:38ch;margin:0}
@@ -34,11 +34,11 @@ a{color:inherit}
 .contact a{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,8vw,54px);text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:5px}
 .footer{padding:110px 14px 110px;text-align:center;overflow:hidden}
 .footer .quote{font-family:"Space Mono",monospace;font-size:12px;line-height:1.8;text-transform:uppercase;max-width:34ch;margin:0 auto 54px}
-.footer .giant{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(38px,11.4vw,150px);line-height:.92;white-space:nowrap;max-width:100%;overflow:hidden}
+.footer .giant{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(34px,10.2vw,140px);line-height:.92;white-space:nowrap;max-width:100%;overflow:hidden}
 .footer .giant a{text-decoration:none}
 .footer-logo{width:min(88vw,720px);aspect-ratio:966/389;background:var(--logo) center/contain no-repeat;margin:0 auto 44px;background-color:transparent}
 .legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #333;margin-top:44px;padding-top:18px;font-family:"Space Mono",monospace;font-size:10px;text-transform:uppercase;color:#aaa;text-align:left}
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.film .strip{animation:none}.reveal{transition:none;opacity:1;transform:none}}
 
@@ -50,7 +50,7 @@ a{color:inherit}
 .film figure{cursor:pointer}
 .film img{transition:filter .45s ease,transform .45s ease}
 .film figure:hover img,.film figure.active img{filter:contrast(1.15) saturate(1.1);transform:scale(1.04)}
-.statement h2 .w{display:inline-block;opacity:.14;transform:translateY(26px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+.statement h2 .w{display:inline-block;opacity:.32;transform:none;transition:opacity .5s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
 .statement h2 .w.on{opacity:1;transform:none}
 #progress{position:fixed;top:0;left:0;height:5px;width:0;background:var(--paper);mix-blend-mode:difference;z-index:150}
 @media(prefers-reduced-motion:reduce){#loader{display:none}}
@@ -282,6 +282,11 @@ var open=(slots[d]||[]).some(function(x){return mins>=x[0]&&mins<x[1]});
 document.getElementById('openNow').textContent=open?'● Aperto ora · Via Mariotti 31, Lugo':'○ Chiuso ora · Mar–Sab · Via Mariotti 31';})();
 var sticky=document.querySelector('.sticky'),bookSec=document.getElementById('prenota');
 new IntersectionObserver(function(es){sticky.classList.toggle('hide',es[0].isIntersecting);},{threshold:.12}).observe(bookSec);
+
+
+function fitGiant(){var g=document.querySelector('.footer .giant');if(!g)return;g.style.fontSize='';var size=parseFloat(getComputedStyle(g).fontSize);
+while(g.scrollWidth>g.clientWidth&&size>20){size-=2;g.style.fontSize=size+'px';}}
+addEventListener('resize',fitGiant);addEventListener('load',fitGiant);fitGiant();setTimeout(fitGiant,600);
 
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.18});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
