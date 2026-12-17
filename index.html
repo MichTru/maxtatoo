@@ -113,6 +113,18 @@ textarea{min-height:110px}
 #lightbox button{position:absolute;top:18px;right:18px;background:var(--paper);border:0;padding:14px 18px;font-weight:900;text-transform:uppercase;cursor:pointer}
 .work img{cursor:zoom-in}
 .sticky{transition:transform .35s ease}.sticky.hide{transform:translateY(130%)}
+
+.studio-grid{display:grid;gap:18px;margin-top:56px}
+@media(min-width:760px){.studio-grid{grid-template-columns:1.15fr .85fr}}
+.studio-photo{width:100%;height:100%;min-height:420px;object-fit:cover;filter:grayscale(1) contrast(1.16);display:block}
+.studio-cards{display:grid;gap:14px}
+.studio-card{border:2px solid var(--ink);padding:24px}
+.studio-card b{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(34px,8vw,58px);line-height:.95;display:block}
+.studio-card span{font-family:"Space Mono",monospace;font-size:11px;text-transform:uppercase;line-height:1.7;display:block;margin-top:10px}
+.timeline{display:grid;gap:0;margin-top:18px;border-top:2px solid var(--ink)}
+.timeline div{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:20px 0;border-bottom:2px solid var(--ink);align-items:baseline}
+.timeline b{font-family:Anton,sans-serif;font-size:38px}
+.timeline span{font-family:"Space Mono",monospace;font-size:12px;text-transform:uppercase;line-height:1.7}
 </style><meta property="og:title" content="The Max Tattoo — Lugo dal 1995"><meta property="og:description" content="Max Rambelli tatua dal 1993: Japan, old school, horror, realistico e cover-up a Lugo."><meta property="og:type" content="website"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TattooParlor", "name": "The Max Tattoo", "founder": {"@type": "Person", "name": "Max Rambelli"}, "foundingDate": "1995-04-01", "telephone": "+393474207083", "email": "themax@themaxtattoo.com", "address": {"@type": "PostalAddress", "streetAddress": "Via Franceschino Mariotti 31", "addressLocality": "Lugo", "addressRegion": "RA", "postalCode": "48022", "addressCountry": "IT"}, "sameAs": ["https://www.instagram.com/themaxtattoo/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "15:00", "closes": "19:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Saturday"], "opens": "10:00", "closes": "12:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Saturday"], "opens": "15:00", "closes": "19:30"}]}</script></head><body><div class="grain"></div><div id="progress"></div><div id="loader"><div class="logo"></div><div id="count">1993</div><div class="mono">Carico l’inchiostro</div></div>
 
 <section class="black torn-b">
@@ -131,6 +143,21 @@ textarea{min-height:110px}
 <div class="cols">
 <p class="reveal">Quindi quasi sempre sono in studio, a disegnare o a tatuare. Per prenotare scrivimi su WhatsApp: raccontami idea, zona e dimensione. Ti rispondo io, non un modulo automatico.<br><br>Grazie. Rispettosamente,<br>Max Rambelli ]</p>
 <p class="reveal">Contattami<br><br>WhatsApp 347 420 7083<br>themax@themaxtattoo.com<br>Instagram @themaxtattoo<br><br>Via Mariotti 31, Lugo (RA)<br>Mar–Sab</p>
+</div>
+
+<div class="studio-grid">
+<img class="studio-photo reveal" src="https://michtru.github.io/maxtatoo/media/max-rambelli.webp" alt="Max Rambelli mentre tatua nel suo studio a Lugo">
+<div class="studio-cards">
+<div class="studio-card reveal"><b>1993</b><span>Max inizia a tatuare. Da allora, una mano sola.</span></div>
+<div class="studio-card reveal"><b>1.4.1995</b><span>Apre The Max Tattoo a Lugo, in Galleria del Corso.</span></div>
+<div class="studio-card reveal"><b>2011 → oggi</b><span>Via Franceschino Mariotti 31, nel centro di Lugo.</span></div>
+<div class="studio-card reveal"><b>Bello sulla carta?</b><span>Allora anche sulla pelle. Ogni pezzo nasce disegnato, tra tatuaggio e pittura.</span></div>
+</div></div>
+<div class="timeline">
+<div><b>Mar–Ven</b><span>Martedì, mercoledì e venerdì · 15:00–19:30</span></div>
+<div><b>Gio–Sab</b><span>Giovedì e sabato · 10:00–12:30 e 15:00–19:30</span></div>
+<div><b>Chiuso</b><span>Lunedì e domenica · sessioni del lunedì su richiesta con sovrapprezzo</span></div>
+<div><b>Igiene</b><span>Materiali monouso sterilizzati a norma di legge</span></div>
 </div>
 <div class="contact reveal"><span class="arrow">⟶</span><a href="https://wa.me/393474207083?text=Ciao%20Max%2C%20vorrei%20prenotare%20un%20tatuaggio">Scrivimi</a></div>
 </section>
