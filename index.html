@@ -239,4 +239,15 @@ function show(){document.querySelectorAll('.fstep').forEach((d,i)=>d.style.displ
  const sub=f.querySelector('button[type=submit]');if(sub)sub.style.display=step===2?'':'none'}
 document.getElementById('nextStep').onclick=()=>{step=Math.min(2,step+1);show()};
 document.getElementById('prevStep').onclick=()=>{step=Math.max(0,step-1);show()};show()})();
-</script><a href="#prenota" id="fixedBook" style="position:fixed;left:14px;right:14px;bottom:14px;z-index:60;background:#c8102e;color:#fff;text-align:center;padding:16px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25)">Prenota una seduta</a><script>window.addEventListener('load',()=>{const b=[...document.querySelectorAll('#lavori .filters button')].find(x=>x.textContent.trim()==='Japan');if(b)b.click()})</script><style>#lightbox{z-index:100!important}#lightbox.open ~ #fixedBook{display:none!important}body:has(#lightbox.open) #fixedBook{display:none!important}body:has(#lightbox.open) .stickybar{display:none!important}</style></body></html>
+</script><a href="#prenota" id="fixedBook" style="position:fixed;left:14px;right:14px;bottom:14px;z-index:60;background:#c8102e;color:#fff;text-align:center;padding:16px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25)">Prenota una seduta</a><script>window.addEventListener('load',()=>{const b=[...document.querySelectorAll('#lavori .filters button')].find(x=>x.textContent.trim()==='Japan');if(b)b.click()})</script><style>#lightbox{z-index:100!important}#lightbox.open ~ #fixedBook{display:none!important}body:has(#lightbox.open) #fixedBook{display:none!important}body:has(#lightbox.open) .stickybar{display:none!important}</style><style>
+#instagram{padding-top:28px!important;padding-bottom:28px!important}
+#instagram h2{font-size:34px!important;line-height:.95!important;margin:4px 0 8px!important}
+#instagram p{font-size:16px!important;line-height:1.35!important;margin:6px 0!important}
+#instagram .ig-grid,#instagram .grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:6px!important}
+#instagram figure{margin:0!important}
+#instagram figure img{aspect-ratio:1!important;height:auto!important;object-fit:cover!important}
+#instagram figcaption{display:none!important}
+#instagram .stories a{transform:scale(.72);margin:-12px -8px}
+#instagram section{padding:18px 0!important}
+#instagram h3{font-size:20px!important;margin:10px 0 4px!important}
+</style></body></html>
