@@ -146,7 +146,7 @@ document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{document.querySe
 <h3>Dove</h3><p>Via Franceschino Mariotti 31, 48022 Lugo (RA)<br/><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Max+Tattoo+Via+Mariotti+31+Lugo">Apri indicazioni →</a></p>
 <h3>Contatti</h3><p>WhatsApp <a href="https://wa.me/393474207083">347 420 7083</a><br/>Studio <a href="tel:+39054533816">0545 33816</a><br/>themax@themaxtattoo.com</p></div></footer>
 </main>
-<div class="stickybar"><a class="wa" href="https://wa.me/393474207083?text=Ciao%20Max%2C%20vorrei%20prenotare%20una%20seduta">Prenota su WhatsApp</a><a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=The+Max+Tattoo+Lugo">Indicazioni</a></div>
+
 <script>document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');document.querySelectorAll('.flash figure').forEach(f=>f.style.display=(b.dataset.f==='all'||f.dataset.cat===b.dataset.f)?'':'none')})</script>
 <style>
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
@@ -256,4 +256,13 @@ section{background-image:none!important}
 #instagram iframe{border-radius:20px;position:relative}
 #prenota{background:#141210!important;color:#f2ead9!important;border-radius:32px;margin:14px}
 #prenota h2,#prenota p{color:#f2ead9!important}
+</style><style>
+body{color:#141210}
+section p,section li,footer p{color:#2a2521!important}
+#cover p,#cover li,#instagram p,#instagram li,#prenota>p,#prenota .sub{color:#fff!important}
+#prenota form p,#prenota form label{color:#141210!important}
+a{color:#a30d24}
+#cover a,#instagram a,#prenota a{color:#fff}
+.eyebrow{color:#a30d24!important}
+#cover .eyebrow,#instagram .eyebrow,#prenota .eyebrow{color:#ffd9de!important}
 </style></body></html>
