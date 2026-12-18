@@ -185,7 +185,7 @@ bk.addEventListener('input',()=>{const d={};['nome','tel','tipo','zona','quando'
 </script><script>
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 document.querySelectorAll('.works figure a,.flash figure a[href="#prenota"]').forEach(a=>a.addEventListener('click',()=>{const t=a.closest('figure').querySelector('img').alt;const d=document.querySelector('[name=desc]');if(d&&!d.value.includes(t))d.value='Mi interessa un pezzo come: '+t+'. '+(d.value||'')}));
-</script><script>addEventListener("scroll",()=>{document.querySelector(".stickybar").classList.toggle("show",scrollY>700)},{passive:true})</script><a aria-label="Torna su" href="#" id="topBtn" style="position:fixed;right:14px;bottom:92px;background:var(--ink);color:#f2ead9;padding:12px 16px;text-decoration:none;font-weight:700;z-index:30">↑</a>
+</script><script>addEventListener("scroll",()=>{document.querySelector(".stickybar")?.classList.toggle("show",scrollY>700)},{passive:true})</script><a aria-label="Torna su" href="#" id="topBtn" style="position:fixed;right:14px;bottom:92px;background:var(--ink);color:#f2ead9;padding:12px 16px;text-decoration:none;font-weight:700;z-index:30">↑</a>
 <script>
 // Lightbox con navigazione e prenota
 (function(){const imgs=[...document.querySelectorAll('.works figure img,.flash figure img')];let i=0;
